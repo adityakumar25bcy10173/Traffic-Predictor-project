@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aditya25bcy10173-a11y/Traffic-Predictor-project"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/Traffic-Predictor-project?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/Traffic-Predictor-project/fork"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/Traffic-Predictor-project?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/Traffic-Predictor-project/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/Traffic-Predictor-project?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+  <a href="https://github.com/adityakumar25bcy10173/Traffic-Predictor-project"><img src="https://img.shields.io/github/stars/adityakumar25bcy10173/Traffic-Predictor-project?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/adityakumar25bcy10173/Traffic-Predictor-project/fork"><img src="https://img.shields.io/github/forks/adityakumar25bcy10173/Traffic-Predictor-project?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/adityakumar25bcy10173/Traffic-Predictor-project/issues"><img src="https://img.shields.io/github/issues/adityakumar25bcy10173/Traffic-Predictor-project?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
 </p>
 
 
@@ -85,7 +85,7 @@ flowchart TD
 ### 1. Clone and enter the project
 
 ```bash
-git clone https://github.com/aditya25bcy10173-a11y/Traffic-Predictor-project.git
+git clone https://github.com/adityakumar25bcy10173/Traffic-Predictor-project.git
 cd Traffic-Predictor-project
 ```
 
